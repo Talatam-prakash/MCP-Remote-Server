@@ -7,7 +7,7 @@ from fastmcp.server import create_proxy
 # - REMOTE_MCP_AUTH_TOKEN: optional Bearer token if remote auth is enabled
 REMOTE_MCP_URL = os.getenv(
     "REMOTE_MCP_URL",
-    "https://corresponding-indigo-gorilla.fastmcp.app/mcp",
+    "https://easy-coffee-firefly.fastmcp.app/mcp",
 )
 REMOTE_MCP_AUTH_TOKEN = os.getenv("REMOTE_MCP_AUTH_TOKEN")
 
