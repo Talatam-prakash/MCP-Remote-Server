@@ -1,4 +1,5 @@
 from fastmcp import FastMCP
+import os
 
 mcp = FastMCP("mcp-remote-server")
 
@@ -47,4 +48,5 @@ def divide(a: int, b: int) -> int:
     return a / b
 
 if __name__ == "__main__":
-    mcp.run(transport="http", host="0.0.0.0", port=8000)
+    port = os.getenv("PORT", 8000)
+    mcp.run(transport="http", host="0.0.0.0", port=port)
