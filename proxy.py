@@ -29,4 +29,3 @@ mcp = create_proxy(config, name="Prakash Expense Tracker Server")
 
 if __name__ == "__main__":
     mcp.run()
-    
